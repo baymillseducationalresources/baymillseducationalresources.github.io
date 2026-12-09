@@ -1,0 +1,4 @@
+﻿RequestedName,ObservedName,Status,Stage,OS,Build,MemoryGiB,LastBoot,CheckedUtc,Error
+file01,FILE01,OK,Complete,Windows Server 2025,26100,16,2026-11-29T02:15:00,2026-12-06T13:00:00Z,
+app01,,Failed,Connect,,,,,2026-12-06T13:00:20Z,Illustrative connection timeout
+dc02,DC02,OK,Complete,Windows Server 2025,26100,8,2026-11-29T02:30:00,2026-12-06T13:00:21Z,

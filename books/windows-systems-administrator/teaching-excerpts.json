@@ -1,0 +1,15 @@
+{
+  "loop_intro": "foreach ($name in $names) {\n    Write-Output $name\n}",
+  "type_intro": "$number = 20\n$text = '20'\n$number + 5\n$text + '5'",
+  "if_intro": "$availableGiB = 0.7\nif ($availableGiB -lt 1) {\n    'Review memory demand'\n}\nelse {\n    'No threshold alert'\n}",
+  "conditions": "$aboveThreshold = $true\n$sampleIsRecent = $false\nif ($aboveThreshold -and $sampleIsRecent) {\n    'Investigate current measurement'\n}\nelse {\n    'Check conditions and data freshness'\n}",
+  "session_intro": "$session = $null\ntry {\n    $session = New-CimSession -ComputerName FILE01 -ErrorAction Stop\n    Get-CimInstance -CimSession $session -ClassName Win32_OperatingSystem -ErrorAction Stop\n}\nfinally {\n    if ($null -ne $session) {\n        Remove-CimSession -CimSession $session\n    }\n}",
+  "object_intro": "$os = Get-CimInstance -ClassName Win32_OperatingSystem\n$cs = Get-CimInstance -ClassName Win32_ComputerSystem\n[pscustomobject]@{\n    Name = $cs.Name\n    OS = $os.Caption\n    Build = $os.BuildNumber\n}",
+  "function_intro": "function Get-PlanningHeadroom {\n    param(\n        [Parameter(Mandatory)]\n        [ValidateRange(0, 1000000)]\n        [double]$FreeGiB,\n        [Parameter(Mandatory)]\n        [ValidateRange(0, 1000000)]\n        [double]$ReserveGiB\n    )\n    $FreeGiB - $ReserveGiB\n}",
+  "errors_intro": "try {\n    Get-Content -LiteralPath '.\\missing-file.txt' -ErrorAction Stop\n}\ncatch {\n    Write-Warning $_.Exception.Message\n}",
+  "inventory_params": "[CmdletBinding()]\nparam(\n    [Parameter(Mandatory)]\n    [ValidateNotNullOrEmpty()]\n    [string[]]$ComputerName,\n\n    [Parameter(Mandatory)]\n    [ValidateNotNullOrEmpty()]\n    [string]$OutputDirectory\n)",
+  "inventory_queries": "$session = New-CimSession -ComputerName $name -ErrorAction Stop\n$stage = 'Read operating system'\n$os = Get-CimInstance -CimSession $session -ClassName Win32_OperatingSystem -ErrorAction Stop\nif ($null -eq $os) { throw 'No operating-system object returned.' }\n$stage = 'Read computer system'\n$cs = Get-CimInstance -CimSession $session -ClassName Win32_ComputerSystem -ErrorAction Stop\nif ($null -eq $cs) { throw 'No computer-system object returned.' }\n$stage = 'Validate returned fields'\nif ([string]::IsNullOrWhiteSpace($cs.Name) -or\n    [string]::IsNullOrWhiteSpace($os.Caption) -or\n    [string]::IsNullOrWhiteSpace([string]$os.BuildNumber) -or\n    $null -eq $os.LastBootUpTime -or\n    $null -eq $cs.TotalPhysicalMemory -or\n    $cs.TotalPhysicalMemory -le 0) {\n    throw 'One or more required inventory fields are missing.'\n}",
+  "verify_example": ".\\Test-InventoryReport.ps1 -RunDirectory 'C:\\NorthlineReports\\ACTUAL-RUN-ID'",
+  "scheduler_example": "Program: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\nArguments: -NoProfile -File \"C:\\NorthlineScripts\\Invoke-NorthlineInventoryScheduled.ps1\" ",
+  "shouldprocess_intro": "if ($PSCmdlet.ShouldProcess($Path, 'Create practice folder')) {\n    New-Item -Path $Path -ItemType Directory -ErrorAction Stop | Out-Null\n}"
+}

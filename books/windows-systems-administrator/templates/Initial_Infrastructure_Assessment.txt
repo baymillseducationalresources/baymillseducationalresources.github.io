@@ -1,0 +1,14 @@
+INITIAL INFRASTRUCTURE ASSESSMENT — authorized scope only
+Date: __________  Owner: __________  Approved targets: __________
+
+[ ] Confirm scope, contacts and restricted documentation location.
+[ ] Collect existing diagrams, inventory, licenses and tickets.
+[ ] Identify business-critical services and owners.
+[ ] Reconcile asset, VM, network, DNS and DHCP records.
+[ ] Identify share, account, task, certificate and backup dependencies.
+[ ] Confirm last recovery evidence and approved recovery targets.
+[ ] Record evidence status, gaps and next investigative actions.
+[ ] Obtain authorization before any change.
+[ ] Store the updated baseline and review history securely.
+
+Do not include passwords, private keys, employee records or unauthorized discovery.

@@ -1,0 +1,3 @@
+﻿Subnet,IPAddress,AssignmentType,IntendedHost,ObservedHost,DNSRecord,Owner,EvidenceStatus,Source,ObservedAt
+10.40.10.0/24,10.40.10.20,Static,FILE01,Unknown,file01.corp.example.com,IT,Reported,Canonical plan,Not observed
+,,,,,,,,,

@@ -1,0 +1,2 @@
+﻿Priority,Service,Dependencies,Recovery action,Acceptance evidence,Owner,RPO,RTO
+1,Identity and DNS,"Clean network, time, access to good backups",Confirm known healthy directory or activate documented recovery plan,"Authorized identity, DNS queries and replication checks",Directory owner,Service-specific,Service-specific

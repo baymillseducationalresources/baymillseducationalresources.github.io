@@ -1,0 +1,3 @@
+﻿RecordID,Scope,Destination,IndependentCopy,Schedule,Retention,LastSuccess,RestoreEvidence,RPO,RTO,Owner,EvidenceSource,ObservedAt
+EX-BK-01,Business files,BK01,Required,Unknown,Unknown,Unknown,Unknown,24h target,4h target,IT,Canonical plan,Not observed
+,,,,,,,,,,,,

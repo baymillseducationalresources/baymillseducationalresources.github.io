@@ -1,0 +1,2 @@
+﻿Test date,Service,Backup version,Recovery target,Expected file,Actual outcome,Elapsed time,User verification,Follow-up
+2026-12-01,FILE01,11/30/2026-18:00,C:\AdminLab\Recovered,Production-Schedule.xlsx,Opened correct Monday version,3 h 20 min example,Pat confirms contents; current file preserved,Review test coverage

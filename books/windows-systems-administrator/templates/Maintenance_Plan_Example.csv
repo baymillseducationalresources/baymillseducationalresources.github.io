@@ -1,0 +1,2 @@
+﻿Window,Scope,Prechecks,Implementation step,Stop condition,Verification,Rollback,Communication
+Sunday approved window,FILE01 maintenance,"Verify backups, health and service owners",Apply approved update and restart,Storage path or service fails,Employee opens share and writes test document,Follow documented recovery; stop next change,Notify owner and update incident

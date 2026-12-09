@@ -1,0 +1,3 @@
+﻿AssetID,Hostname,PhysicalOrVM,HostOrLocation,OS,Build,Role,Owner,MaintenanceWindow,EvidenceStatus,EvidenceSource,ObservedAt,Notes
+EX-001,FILE01,VM,Confirm,Windows Server 2025,Unknown,File service,IT,Sunday 02:00-04:00,Reported,Canonical plan,Not observed,Illustrative only
+,,,,,,,,,,,,

@@ -1,0 +1,2 @@
+﻿Workload,Source,Destination,Compatibility,Dependencies,Cutover,Rollback,Owner
+File shares,FILE01,Temporary destination,"Check OS, application and role support","DNS, AD, SMB, shares, ACL, backups",Freeze writes then final transfer and identity cutover,Preserve source and reconcile post-cutover writes,File service owner

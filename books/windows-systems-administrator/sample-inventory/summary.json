@@ -1,0 +1,9 @@
+{
+  "RunId": "illustrative",
+  "FinishedUtc": "2026-12-06T13:00:22Z",
+  "Status": "Partial",
+  "Requested": 3,
+  "Succeeded": 2,
+  "Failed": 1,
+  "Csv": "inventory.csv"
+}

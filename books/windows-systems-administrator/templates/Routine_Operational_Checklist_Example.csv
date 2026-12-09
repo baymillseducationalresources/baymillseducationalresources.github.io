@@ -1,0 +1,5 @@
+﻿Frequency,Task,Evidence,Owner,Exception and action
+Daily,"Review availability, backup scope and alerts",Dashboard plus representative service checks,Duty admin,Record and escalate deviations
+Weekly,"Review outstanding incidents, capacity trends and restore sample",Ticket and capacity records,Service owner,Investigate missed checks
+Monthly,"Review patching, access, certificates, licensing and capacity",Approved records and owner review,Operations lead,Schedule required change
+Annual,"Review disaster recovery, support contracts and lifecycle",Recovery exercise and renewal plan,Business and technical owners,Update plans and training

@@ -1,0 +1,2 @@
+﻿Check,Expected result,Observed result,Evidence,Responsible person,Decision
+Production share,Approved user reads/writes and unapproved user denied,Illustrative: expected results,Pat completed test file; unrelated access denied,File service owner,Proceed only after all gates

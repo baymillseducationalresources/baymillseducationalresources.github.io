@@ -1,0 +1,2 @@
+﻿Change ID,Business reason,Scope,Affected users,Dependencies,Risk,Approval,Implementation,Verification,Rollback,Communication
+NL-CH-025,Renew certificate before expiration,APP01 HTTPS binding,Intranet users,"DNS, certificate chain, IIS",Incorrect binding or service loss,Service and technical owner,Install valid certificate; select correct binding,Normal URL usable; correct certificate presented,Restore valid previously approved binding if still safe,Notify users before and after

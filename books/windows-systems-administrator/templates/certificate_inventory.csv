@@ -1,0 +1,3 @@
+﻿RecordID,Endpoint,Store,Subject,SANs,Issuer,Thumbprint,Expiry,PrivateKeyAssociated,RenewalOwner,EvidenceSource,ObservedAt
+EX-CERT-01,app01.corp.example.com,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,IT,Canonical plan,Not observed
+,,,,,,,,,,,

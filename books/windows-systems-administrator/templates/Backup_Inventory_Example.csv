@@ -1,0 +1,2 @@
+﻿Service,Protected information,Schedule,Repository,Independent copy,Retention,Recovery objective,Owner,Last tested
+FILE01,D:\Shares and configuration,Nightly 18:00,BK01,Protected offsite,30 daily points (proposed),24 h RPO / 4 h RTO,File service owner,Fictional test; check latest point
